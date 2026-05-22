@@ -1,0 +1,6 @@
+{
+  "name": "Python MCQs Quiz App",
+  "description": "A beginner-friendly Python Multiple Choice Questions quiz application featuring Gemini-powered AI quiz generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
